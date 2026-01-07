@@ -1,0 +1,3 @@
+edu;23
+mari;22
+mariana;22

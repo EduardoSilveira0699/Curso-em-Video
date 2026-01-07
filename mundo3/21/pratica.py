@@ -1,0 +1,20 @@
+def fatorial(num=1):
+    f = 1
+    for c in range(num,0,-1):
+        f*=c
+    return f
+
+n = int(input('Digite numero: '))
+print(fatorial(n))
+
+def par(num2):
+    if num2 % 2 == 0:
+        return True
+    else:
+        return False
+
+numero = int(input('Digite um numero: '))
+if par(numero):
+    print('Par')
+else: 
+    print('Impar')
